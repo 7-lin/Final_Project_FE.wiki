@@ -11,6 +11,6 @@
 -
 
 ## 4. 🌟 기타 자료
-- [역할] (https://github.com/7-lin/Final_Project_FE/wiki)
+- [역할](https://github.com/7-lin/Final_Project_FE/wiki)
 - [팀 컨벤션](https://github.com/7-lin/Final_Project_FE/wiki)
 - [코드리뷰 가이드](https://github.com/7-lin/Final_Project_FE/wiki)
